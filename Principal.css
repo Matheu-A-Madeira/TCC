@@ -1,8 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 
-
-
-
 body {
   background-color: rgb(2, 61, 84);
   font-family: Arial, sans-serif;
@@ -178,7 +175,7 @@ body {
 }
 
 .search-button {
-    background: linear-gradient(135deg, #000000 0%, #000000 100%);
+    background: white;
     color: rgb(2, 61, 84);
     border: none;
     padding: 15px 25px;
@@ -196,5 +193,8 @@ body {
     transform: translateY(0);
 }
 
-
+.search-button img {
+    max-width: 1rem;
+    max-height: 1rem;
+}
 
