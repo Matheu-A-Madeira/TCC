@@ -1,0 +1,13 @@
+IDEIA 1
+Site sobre manutenção de Computador
+tem que conter pelo menos 3 paginas no site (cadastro, pagina principal e pagina da visualização 3d)
+vai conter sistema para verificar qual peça do computador foi trocada e quando foi trocada, visualização 3d(se possível), cadastro de cliente.
+
+IDEIA 2
+Site para ajudar alunos do curso de DSIS
+tem que conter pelo menos 3 paginas no site (cadastro, pagina principal e paginas de estudo sobre o assunto escolhido)
+
+
+https://www.youtube.com/watch?v=gLcDV_R4XAo PARALEX com efeito onda
+
+https://www.youtube.com/watch?v=Sf2Vs1PK8cA efeito onda
